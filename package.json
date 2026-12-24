@@ -34,7 +34,7 @@
     "@vue/test-utils": "^2.6.0",
     "@vue/tsconfig": "^0.9.1",
     "happy-dom": "^21.0.4",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "typescript": "~6.0.3",
     "vite": "^8.4.3",
     "vitest": "^5.1.2",
